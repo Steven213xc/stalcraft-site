@@ -1,0 +1,6 @@
+vosk
+pyaudio
+gtts
+pygame
+psutil
+pywin32
